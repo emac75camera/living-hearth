@@ -8,3 +8,5 @@
 .realistic-stage.immersive .exit-immersive,.realistic-stage:fullscreen .exit-immersive{opacity:1;background:#170e0bed;color:#fff;border-color:#fff9;font-weight:600}
 
 .fire-controls select{font:inherit;color:var(--ds-ink);background:var(--ds-page);border:1px solid var(--ds-ink-2);border-radius:8px;padding:10px;max-width:100%}.fire-composite,.fire-composite>div{position:absolute;inset:0}.fire-composite canvas{position:absolute;inset:0;opacity:var(--layer-opacity,.43)}
+
+.suggestions{margin:2.5rem 0;padding:1.4rem;border:1px solid #9f8060;border-radius:12px}.suggestions h2{margin:0 0 .6rem}.suggestions form{display:grid;gap:.65rem}.suggestions textarea{box-sizing:border-box;width:100%;min-height:7rem;padding:.8rem;border:1px solid #947d68;border-radius:6px;font:inherit;color:#251b14;background:#fffdf8;resize:vertical}.suggestions button{justify-self:start;padding:.65rem 1rem;cursor:pointer}.suggestion-note{font-size:.85rem}
